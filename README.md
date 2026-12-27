@@ -18,7 +18,7 @@ Debido al gran volumen de registros (varios millones de filas anuales), se utili
 2. **Limpieza:** Se eliminaron registros con fechas nulas, viajes de prueba internos y registros erróneos con duración menor o igual a 0 minutos o superior a 24 horas (1,440 minutos). Total de registros válidos analizados: **6.221.983**.
 3. **Transformación:** Se crearon las columnas calculadas `duracion_minutos`, `dia_semana_num` y `mes`.
 
-👉 *Puedes revisar todas las consultas utilizadas en el archivo `analisis_cyclistic.sql`.*
+👉 *Puedes revisar todas las consultas utilizadas en el archivo `analisis_cyclistic.sql` [Ver código](./analisis_cyclistic.sql).*
 
 ---
 
